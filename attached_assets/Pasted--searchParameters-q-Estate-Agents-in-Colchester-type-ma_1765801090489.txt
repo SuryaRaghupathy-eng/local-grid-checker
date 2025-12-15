@@ -1,0 +1,655 @@
+{
+    "searchParameters": {
+        "q": "Estate Agents in Colchester",
+        "type": "maps",
+        "num": 10,
+        "page": 1,
+        "ll": "51.889690, 0.899465",
+        "engine": "google"
+    },
+    "ll": "@51.9016973,0.898186,13z",
+    "places": [
+        {
+            "position": 1,
+            "title": "haart Estate and Lettings Agents Colchester",
+            "address": "18-20 Head St, Colchester CO1 1NY, United Kingdom",
+            "latitude": 51.8892187,
+            "longitude": 0.8964350999999999,
+            "rating": 4.8,
+            "ratingCount": 1426,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Property management company",
+                "Real estate agency",
+                "Real estate appraiser"
+            ],
+            "website": "https://www.haart.co.uk/branch-finder/colchester-estate-agents/?utm_source=organic_gmb&utm_medium=organic&referrer=organic_gmb&y_source=1_MzQ0NjU5NTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+            "phoneNumber": "+44 1206 692353",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–6 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://valuation.haart.co.uk/?utm_source=gmb&utm_medium=organic&utm_campaign=valuation&utm_term=appointment_Colchester&utm_content=url&referrer=organic_gmb_valuation_url_appointment_Colchester&y_source=1_MzQ0NjU5NTEtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNKmCpFPeatRxn9qCMdIoqYqaq25c5L-Jvf9-8",
+            "cid": "16250520676698928298",
+            "fid": "0x47d905e5facc244f:0xe1857274ddc7b4aa",
+            "placeId": "ChIJTyTM-uUF2UcRqrTH3XRyheE"
+        },
+        {
+            "position": 2,
+            "title": "William H Brown Estate Agents Colchester Culver Street West",
+            "address": "8 Culver St W, Colchester CO1 1JG, United Kingdom",
+            "latitude": 51.889190799999994,
+            "longitude": 0.8975805,
+            "rating": 4.7,
+            "ratingCount": 505,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Apartment rental agency",
+                "Mortgage lender",
+                "Property management company",
+                "Real estate agency",
+                "Real estate appraiser"
+            ],
+            "website": "https://www.williamhbrown.co.uk/estate-agents/colchester-culver-street-west?utm_source=Google&utm_medium=Main+URL&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjUyNTUyODMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+            "phoneNumber": "+44 1206 577772",
+            "openingHours": {
+                "Monday": "9 AM–5:30 PM",
+                "Tuesday": "9 AM–5:30 PM",
+                "Wednesday": "9 AM–5:30 PM",
+                "Thursday": "9 AM–5:30 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–2 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.williamhbrown.co.uk/property-values?utm_source=Google&utm_medium=Request+Valuation&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjUyNTUyODMtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMM_-XfjrBZyxeLxcyeCY647SsvT74G5K5kW9y6",
+            "cid": "17168320368970516062",
+            "fid": "0x47d904f86a977cfd:0xee422069f697465e",
+            "placeId": "ChIJ_XyXavgE2UcRXkaX9mkgQu4"
+        },
+        {
+            "position": 3,
+            "title": "Harris & Wood",
+            "address": "25 Sir Isaac's Walk, Colchester CO1 1JJ, United Kingdom",
+            "latitude": 51.8878638,
+            "longitude": 0.8982553,
+            "rating": 4.8,
+            "ratingCount": 717,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent"
+            ],
+            "website": "http://www.harrisandwood.co.uk/",
+            "phoneNumber": "+44 1206 656222",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–6 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipN2937VDgv9UORDEH8HKf5kSc23NMawsH31RG5E",
+            "cid": "4165016514356499276",
+            "fid": "0x47d904f70d44b32f:0x39cd1c73dddad34c",
+            "placeId": "ChIJL7NEDfcE2UcRTNPa3XMczTk"
+        },
+        {
+            "position": 4,
+            "title": "Oakheart Property - Colchester Estate and Letting Agency",
+            "address": "2b Cotman Rd, Colchester CO3 4QJ, United Kingdom",
+            "latitude": 51.8807323,
+            "longitude": 0.8663635,
+            "rating": 4.9,
+            "ratingCount": 271,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency"
+            ],
+            "website": "https://oakheart.co.uk/",
+            "phoneNumber": "+44 1206 803308",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–6 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNgxIOGoVmczLrSZPB0hLJ8QnvfBrSC7lpsK1XU",
+            "cid": "7784392427408264746",
+            "fid": "0x47d90356c5b46041:0x6c07b7ab53e90e2a",
+            "placeId": "ChIJQWC0xVYD2UcRKg7pU6u3B2w"
+        },
+        {
+            "position": 5,
+            "title": "Connells Estate Agents Colchester",
+            "address": "3a High St, Colchester CO1 1DA, United Kingdom",
+            "latitude": 51.8895281,
+            "longitude": 0.8966212,
+            "rating": 4.5,
+            "ratingCount": 217,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Apartment rental agency",
+                "Mortgage lender",
+                "Property management company",
+                "Real estate agency",
+                "Real estate appraiser"
+            ],
+            "website": "https://www.connells.co.uk/estate-agents/colchester?utm_source=Google&utm_medium=Main+URL&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjM5MTQ3ODAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+            "phoneNumber": "+44 1206 547431",
+            "openingHours": {
+                "Monday": "9 AM–5:30 PM",
+                "Tuesday": "9 AM–5:30 PM",
+                "Wednesday": "9 AM–5:30 PM",
+                "Thursday": "9 AM–5:30 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–2 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.connells.co.uk/pages/request_valuation?utm_source=Google&utm_medium=Request+Valuation&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjM5MTQ3ODAtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipON4wMmV-b3bjeP5fnh5SIcfcXcKpoQF-WwbuX5",
+            "cid": "17443051162752959970",
+            "fid": "0x47d904f6364e7637:0xf2122a9d82dac5e2",
+            "placeId": "ChIJN3ZONvYE2UcR4sXagp0qEvI"
+        },
+        {
+            "position": 6,
+            "title": "Leaders Letting & Estate Agents in Colchester",
+            "address": "2-4 Headgate, Colchester CO1 1NT, United Kingdom",
+            "latitude": 51.887844799999996,
+            "longitude": 0.8964713999999999,
+            "rating": 4.6,
+            "ratingCount": 687,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Real estate agency"
+            ],
+            "website": "https://www.leaders.co.uk/our-offices/essex/estate-agents-in-colchester/?utm_source=localmaps&utm_medium=gbp&utm_campaign=gmb_colchester&y_source=1_MjAzMjE2ODM1Mi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+            "phoneNumber": "+44 1206 767673",
+            "openingHours": {
+                "Monday": "9 AM–5:30 PM",
+                "Tuesday": "9 AM–5:30 PM",
+                "Wednesday": "9 AM–5:30 PM",
+                "Thursday": "9 AM–5:30 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–1 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.leaders.co.uk/free-property-valuation/?utm_source=localmaps&utm_medium=gbp&utm_campaign=gmb_colchester&utm_content=appointment"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOcXD_G99B-2YF-H-AnEP4jPcmjuLnD0ZlsNwvH",
+            "cid": "10971363848976488052",
+            "fid": "0x47d904f7118c09ad:0x98421d4ab7ce5674",
+            "placeId": "ChIJrQmMEfcE2UcRdFbOt0odQpg"
+        },
+        {
+            "position": 7,
+            "title": "Boydens Colchester Branch",
+            "address": "57-59 Crouch St, Colchester CO3 3EY, United Kingdom",
+            "latitude": 51.8878609,
+            "longitude": 0.8929212,
+            "rating": 4.6,
+            "ratingCount": 499,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency",
+                "Property management company"
+            ],
+            "website": "https://www.boydens.co.uk/branches/colchester?utm_campaign=gmb&utm_medium=organic&utm_source=local",
+            "phoneNumber": "+44 1206 762244",
+            "openingHours": {
+                "Monday": "9 AM–5:30 PM",
+                "Tuesday": "9 AM–5:30 PM",
+                "Wednesday": "9 AM–5:30 PM",
+                "Thursday": "9 AM–5:30 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPu9xdVZoAiZFfDoEL01fsS0WBVyhN65HtkXb_5",
+            "cid": "13996961280645772593",
+            "fid": "0x47d904f43761fcdb:0xc23f32202bc9b531",
+            "placeId": "ChIJ2_xhN_QE2UcRMbXJKyAyP8I"
+        },
+        {
+            "position": 8,
+            "title": "Beresfords Estate Agents - Colchester",
+            "address": "145 High St, Colchester CO1 1PG, United Kingdom",
+            "latitude": 51.889754599999996,
+            "longitude": 0.8982578,
+            "rating": 4.7,
+            "ratingCount": 237,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Commercial real estate agency",
+                "Property management company",
+                "Real estate agency",
+                "Real estate rental agency"
+            ],
+            "website": "https://www.beresfords.co.uk/branches/estate-agents-in-colchester/?utm_source=GMB&utm_medium=organic&utm_content=Website&utm_campaign=Colchester",
+            "phoneNumber": "+44 1206 932778",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–5:30 PM",
+                "Saturday": "9 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.beresfords.co.uk/estate-agents-in-essex/estate-agents-in-colchester/?utm_source=GMB&utm_medium=organic&utm_content=Appointment&utm_campaign=Colchester"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipM4R86vBXOdD5wHx4drMhBDmgUdpg-B9z0VNzw8",
+            "cid": "3984378026311587047",
+            "fid": "0x47d904f9aebee421:0x374b5ab46d2c94e7",
+            "placeId": "ChIJIeS-rvkE2UcR55QsbbRaSzc"
+        },
+        {
+            "position": 9,
+            "title": "Palmer & Partners - Estate & Lettings Agent (Colchester & Coast)",
+            "address": "43 Crouch St, Colchester CO3 3EN, United Kingdom",
+            "latitude": 51.8877732,
+            "longitude": 0.8941243999999999,
+            "rating": 4.7,
+            "ratingCount": 600,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Property maintenance",
+                "Property management company",
+                "Real estate appraiser",
+                "Real estate consultant"
+            ],
+            "website": "https://www.palmerpartners.com/offices/estate-agents/colchester",
+            "phoneNumber": "+44 1206 572233",
+            "openingHours": {
+                "Monday": "8:30 AM–5:30 PM",
+                "Tuesday": "8:30 AM–5:30 PM",
+                "Wednesday": "8:30 AM–5:30 PM",
+                "Thursday": "8:30 AM–5:30 PM",
+                "Friday": "8:30 AM–5 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.palmerpartners.com/call-me-back"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPRNZMUOdN-M69w0ai77TVZnOa1sWnuXqxVFLkz",
+            "cid": "17118833710111301095",
+            "fid": "0x47d904f719f9debb:0xed92508f542a9de7",
+            "placeId": "ChIJu975GfcE2UcR550qVI9Qku0"
+        },
+        {
+            "position": 10,
+            "title": "Gyles & Rose",
+            "address": "The North Colchester Business Centre, Highwoods, Colchester CO4 9AD, United Kingdom",
+            "latitude": 51.9226623,
+            "longitude": 0.9288282999999999,
+            "rating": 5,
+            "ratingCount": 80,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent"
+            ],
+            "website": "http://www.gylesandrose.co.uk/",
+            "phoneNumber": "+44 1206 656556",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–6 PM",
+                "Saturday": "10 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPdAl4g2JMTyBKwqMEjUqha1P0FrGavmZDdWG5s",
+            "cid": "14586288634733883333",
+            "fid": "0x47d90534b80cb383:0xca6ce83b58a16fc5",
+            "placeId": "ChIJg7MMuDQF2UcRxW-hWDvobMo"
+        },
+        {
+            "position": 11,
+            "title": "Gallant Richardson",
+            "address": "5 Culver St W, Colchester CO1 1JG, United Kingdom",
+            "latitude": 51.8891713,
+            "longitude": 0.896948,
+            "rating": 4.5,
+            "ratingCount": 153,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Property management company",
+                "Real estate rental agency"
+            ],
+            "website": "http://www.gallantrichardson.co.uk/",
+            "phoneNumber": "+44 1206 548222",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–6 PM",
+                "Saturday": "9 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOgyN8G3uZ3CKU7wn4gzRjAz5UvOUfjcaCZGxU5",
+            "cid": "16089150409089031682",
+            "fid": "0x47d904f7b29dac5f:0xdf48250d97951e02",
+            "placeId": "ChIJX6ydsvcE2UcRAh6Vlw0lSN8"
+        },
+        {
+            "position": 12,
+            "title": "Fenn Wright Colchester",
+            "address": "146 High St, Colchester CO1 1PW, United Kingdom",
+            "latitude": 51.8897755,
+            "longitude": 0.8981448,
+            "rating": 4.1,
+            "ratingCount": 142,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Commercial agent",
+                "Commercial real estate agency",
+                "Property management company",
+                "Real estate appraiser",
+                "Real estate rental agency",
+                "Real estate surveyor",
+                "Surveyor"
+            ],
+            "website": "https://www.fennwright.co.uk/about-us/locations/colchester/",
+            "phoneNumber": "+44 1206 763388",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–5:30 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuuQX9Y2P3vy5WXS2G-3fopuYP6qEh0zdC9A48eQ89PwsYZMY6XzArFxzdmK9l8lOYHQja3mNekgXk8_T70CUTPWtxUaI4xFoj9_FHoLg6S5RQ3trjjC4a0kEU1Vr-oqBzZBeO_Q",
+            "cid": "1292134075949455344",
+            "fid": "0x47d904f7bf79be05:0x11ee9518972517f0",
+            "placeId": "ChIJBb55v_cE2UcR8BcllxiV7hE"
+        },
+        {
+            "position": 13,
+            "title": "Elms Price & Co",
+            "address": "15 Crouch St, Colchester CO3 3EN, United Kingdom",
+            "latitude": 51.8877885,
+            "longitude": 0.8955854,
+            "rating": 4.9,
+            "ratingCount": 194,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency",
+                "Property management company"
+            ],
+            "website": "http://www.elmsprice.com/",
+            "phoneNumber": "+44 1206 369269",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMAF5XiwZSEWjtAmL7W7yaiHc93NNCv4_pGra3kiGQoVgNzwyBsSSzS0I3qp8xLk_DFxiQPlXuv8Hl9hPQzaVfMIo9IwZBrYJAzsBgs6fadq4Za1AJ4ooXGtcOKBUTj3GP8EU",
+            "cid": "1609466626400389541",
+            "fid": "0x47d904f6edc275c5:0x1655f95e907109a5",
+            "placeId": "ChIJxXXC7fYE2UcRpQlxkF75VRY"
+        },
+        {
+            "position": 14,
+            "title": "Martin & Co Colchester Lettings & Estate Agents",
+            "address": "11 North Hill, Colchester CO1 1DZ, United Kingdom",
+            "latitude": 51.891070199999994,
+            "longitude": 0.8965807,
+            "rating": 4.4,
+            "ratingCount": 231,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Apartment rental agency",
+                "Estate appraiser",
+                "Property investment company",
+                "Property management company",
+                "Real estate agency",
+                "Real estate consultant",
+                "Real estate developer",
+                "Real estate rental agency",
+                "Real estate surveyor"
+            ],
+            "website": "https://www.martinco.com/estate-agents-and-letting-agents/branch/colchester/?utm_source=google&utm_medium=local&utm_campaign=gmb-colchester-website",
+            "phoneNumber": "+44 1206 760950",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–6 PM",
+                "Saturday": "10 AM–2 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.martinco.com/estate-agents-and-letting-agents/branch/colchester/valuation/?utm_source=google&utm_medium=local&utm_campaign=gmb-colchester-Appointment"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMzl67jCvhJt3X7fLPNFhSe_yTlbY2myX6E43nL",
+            "cid": "14576753803087079315",
+            "fid": "0x47d904f6298c8551:0xca4b085a5b546793",
+            "placeId": "ChIJUYWMKfYE2UcRk2dUW1oIS8o"
+        },
+        {
+            "position": 15,
+            "title": "Michaels Property Consultants",
+            "address": "62 Head St, Colchester CO1 1PB, United Kingdom",
+            "latitude": 51.888057499999995,
+            "longitude": 0.8966394999999999,
+            "rating": 4.6,
+            "ratingCount": 395,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency"
+            ],
+            "website": "http://www.michaelsproperty.co.uk/",
+            "phoneNumber": "+44 1206 576999",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–6 PM",
+                "Saturday": "9 AM–5 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipM2pzO31sAeySGcZhmbMYuw3PXPEYLoqixCyjEV",
+            "cid": "7077454794751223285",
+            "fid": "0x47d904f691e93fdf:0x62382ba34b0825f5",
+            "placeId": "ChIJ3z_pkfYE2UcR9SUIS6MrOGI"
+        },
+        {
+            "position": 16,
+            "title": "Belvoir Colchester Sales & Lettings",
+            "address": "1, Montrose House, Eld Ln, Colchester CO1 1LS, United Kingdom",
+            "latitude": 51.888058,
+            "longitude": 0.9017135,
+            "rating": 4.5,
+            "ratingCount": 128,
+            "type": "Real estate rental agency",
+            "types": [
+                "Real estate rental agency"
+            ],
+            "website": "http://www.belvoir.co.uk/colchester",
+            "phoneNumber": "+44 1206 364444",
+            "openingHours": {
+                "Monday": "9:45 AM–5 PM",
+                "Tuesday": "9 AM–5 PM",
+                "Wednesday": "9 AM–5 PM",
+                "Thursday": "9 AM–5 PM",
+                "Friday": "9 AM–5 PM",
+                "Saturday": "10 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://colchesterbelvoir.lead.pro/"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPb6GSfWBLwkyzK-CrPRDXb44h0xitUSKD_aGXN",
+            "cid": "14914122804966507452",
+            "fid": "0x47d904f9cfbb59ab:0xcef99bac3694c3bc",
+            "placeId": "ChIJq1m7z_kE2UcRvMOUNqyb-c4"
+        },
+        {
+            "position": 17,
+            "title": "Temme English",
+            "address": "1 George Williams Way, Colchester CO1 2JS, United Kingdom",
+            "latitude": 51.886083799999994,
+            "longitude": 0.9085205,
+            "rating": 4.7,
+            "ratingCount": 135,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency"
+            ],
+            "website": "https://temmeenglish.co.uk/colchester/",
+            "phoneNumber": "+44 1206 578112",
+            "openingHours": {
+                "Monday": "8:30 AM–6 PM",
+                "Tuesday": "8:30 AM–6 PM",
+                "Wednesday": "8:30 AM–6 PM",
+                "Thursday": "8:30 AM–6 PM",
+                "Friday": "8:30 AM–6 PM",
+                "Saturday": "8:45 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMO4mgEa75e5NcqGMex4xpzfgOIzvOZBhnm9V0Z",
+            "cid": "11333634330469640125",
+            "fid": "0x47d90458f6a954cd:0x9d49286019d0a7bd",
+            "placeId": "ChIJzVSp9lgE2UcRvafQGWAoSZ0"
+        },
+        {
+            "position": 18,
+            "title": "William H Brown Estate Agents Colchester St Johns",
+            "address": "42A St Christopher Rd, Colchester CO4 0NA, United Kingdom",
+            "latitude": 51.9029168,
+            "longitude": 0.9300084,
+            "rating": 4.7,
+            "ratingCount": 128,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Apartment rental agency",
+                "Mortgage lender",
+                "Property management company",
+                "Real estate agency",
+                "Real estate appraiser"
+            ],
+            "website": "https://www.williamhbrown.co.uk/estate-agents/colchester-st-johns?utm_source=Google&utm_medium=Main+URL&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjUyNTUxMTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+            "phoneNumber": "+44 1206 843464",
+            "openingHours": {
+                "Monday": "9 AM–5:30 PM",
+                "Tuesday": "9 AM–5:30 PM",
+                "Wednesday": "9 AM–5:30 PM",
+                "Thursday": "9 AM–5:30 PM",
+                "Friday": "9 AM–5:30 PM",
+                "Saturday": "9 AM–2 PM",
+                "Sunday": "Closed"
+            },
+            "bookingLinks": [
+                "https://www.williamhbrown.co.uk/property-values?utm_source=Google&utm_medium=Request+Valuation&utm_campaign=Google+Knowledge+Panel&utm_id=YEXT&y_source=1_NjUyNTUxMTktNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+            ],
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMhkv5VU071kB7oNnK5a85-FjSx0gQq8l0KaFo4",
+            "cid": "16091823653551602150",
+            "fid": "0x47d905bc98efa7eb:0xdf51a45ad22bf9e6",
+            "placeId": "ChIJ66fvmLwF2UcR5vkr0lqkUd8"
+        },
+        {
+            "position": 19,
+            "title": "Jackson Co Property Services",
+            "address": "60 Caelum Dr, Colchester CO2 8FP, United Kingdom",
+            "latitude": 51.881026899999995,
+            "longitude": 0.9278449,
+            "rating": 3.6,
+            "ratingCount": 548,
+            "type": "Real estate agency",
+            "types": [
+                "Real estate agency",
+                "Property management company"
+            ],
+            "website": "https://www.jacksonco.co.uk/",
+            "phoneNumber": "+44 1206 863900",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–6 PM",
+                "Saturday": "9 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMC43Nswx6K_LAflkY0EuhsKPBDn4tFXZQYZCYn",
+            "cid": "9542804946308281845",
+            "fid": "0x47d9050e64e7cc4b:0x846eda89e98bb5f5",
+            "placeId": "ChIJS8znZA4F2UcR9bWL6YnaboQ"
+        },
+        {
+            "position": 20,
+            "title": "Jackson-Stops Estate Agents Colchester",
+            "address": "10 Church St, Colchester CO1 1NF, United Kingdom",
+            "latitude": 51.8889596,
+            "longitude": 0.8956322,
+            "rating": 5,
+            "ratingCount": 23,
+            "type": "Real estate agent",
+            "types": [
+                "Real estate agent",
+                "Mortgage broker",
+                "Property investment company",
+                "Real estate appraiser",
+                "Real estate auctioneer",
+                "Real estate consultant",
+                "Real estate developer"
+            ],
+            "website": "https://www.jackson-stops.co.uk/branches/colchester#utm_source=gbp&utm_medium=maps&utm_content=colchester",
+            "phoneNumber": "+44 1206 982272",
+            "openingHours": {
+                "Monday": "9 AM–6 PM",
+                "Tuesday": "9 AM–6 PM",
+                "Wednesday": "9 AM–6 PM",
+                "Thursday": "9 AM–6 PM",
+                "Friday": "9 AM–5 PM",
+                "Saturday": "10 AM–4 PM",
+                "Sunday": "Closed"
+            },
+            "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMhqWeDVL8blrz7uDSYiwwncW8707ndSCFgofSW",
+            "cid": "15967656764094930736",
+            "fid": "0x47d90523c5843ef7:0xdd98833a073ddf30",
+            "placeId": "ChIJ9z6ExSMF2UcRMN89BzqDmN0"
+        }
+    ],
+    "credits": 3
+}
